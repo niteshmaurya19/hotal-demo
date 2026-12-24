@@ -343,11 +343,11 @@
       requestAnimationFrame(() => {
         backdrop.classList.add("is-open");
         drawer.classList.add("is-open");
+        closeBtn.focus();
       });
       drawer.setAttribute("aria-hidden", "false");
       toggle.setAttribute("aria-expanded", "true");
       document.body.classList.add("drawer-open");
-      closeBtn.focus();
     }
 
     function closeDrawer() {
